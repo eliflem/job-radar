@@ -1,5 +1,5 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "sources": {
   "companies": {
    "DeepL": "ashby/deepl: 10 open, 0 relevant",
@@ -9,7 +9,7 @@
    "Black Forest Labs": "ashby/black-forest-labs: 20 open, 0 relevant",
    "Merantix": "personio/merantix: 8 open, 0 relevant",
    "Aleph Alpha": "ashby/alephalpha: 2 open, 0 relevant",
-   "ElevenLabs": "ashby/elevenlabs: 108 open, 2 relevant",
+   "ElevenLabs": "ashby/elevenlabs: 109 open, 2 relevant",
    "Helsing": "greenhouse/helsing: 176 open, 5 relevant",
    "Knowunity": "ashby/knowunity: 5 open, 0 relevant",
    "Tacto": "ashby/tacto: 28 open, 0 relevant",
@@ -28,7 +28,7 @@
    "GetYourGuide": "ashby/getyourguide: 71 open, 6 relevant",
    "Contentful": "greenhouse/contentful: 49 open, 0 relevant",
    "Delivery Hero": "smartrecruiters/deliveryhero: 100 open, 0 relevant",
-   "HelloFresh": "greenhouse/hellofresh: 354 open, 1 relevant",
+   "HelloFresh": "greenhouse/hellofresh: 355 open, 1 relevant",
    "Choco": "no open roles found (check slug/ats in config.yaml)",
    "Sennder": "no open roles found (check slug/ats in config.yaml)",
    "Forto": "ashby/forto: 11 open, 1 relevant",
@@ -74,7 +74,7 @@
    "Rasa": "ashby/rasa: 3 open, 0 relevant",
    "Spread": "no open roles found (check slug/ats in config.yaml)",
    "LiveEO": "no open roles found (check slug/ats in config.yaml)",
-   "Voize": "ashby/voize: 45 open, 4 relevant",
+   "Voize": "ashby/voize: 46 open, 5 relevant",
    "Elephant": "no open roles found (check slug/ats in config.yaml)",
    "Diligent AI": "no open roles found (check slug/ats in config.yaml)",
    "Terra One": "no open roles found (check slug/ats in config.yaml)",
@@ -112,7 +112,7 @@
    "everphone": "personio/everphone: 9 open, 2 relevant",
    "Zenjob": "ashby/zenjob: 12 open, 1 relevant",
    "Seven Education": "no open roles found (check slug/ats in config.yaml)",
-   "Doctolib": "ashby/doctolib: 147 open, 4 relevant",
+   "Doctolib": "ashby/doctolib: 148 open, 4 relevant",
    "Adjust": "recruitee/adjust: 30 open, 0 relevant",
    "Mobimeo": "personio/mobimeo: 2 open, 0 relevant",
    "Leapsome": "no open roles found (check slug/ats in config.yaml)",
@@ -151,7 +151,7 @@
    "Weaviate": "ashby/weaviate: 2 open, 0 relevant",
    "Tinybird": "lever/tinybird: 1 open, 0 relevant",
    "Grafana Labs": "greenhouse/grafanalabs: 137 open, 7 relevant",
-   "Elastic": "greenhouse/elastic: 369 open, 0 relevant",
+   "Elastic": "greenhouse/elastic: 376 open, 0 relevant",
    "Vercel": "greenhouse/vercel: 85 open, 0 relevant",
    "Clerk": "ashby/clerk: 2 open, 0 relevant",
    "Railway": "ashby/railway: 7 open, 0 relevant",
@@ -192,22 +192,22 @@
   },
   "remote_boards": {
    "remotive": "50 listings, 11 relevant",
-   "remoteok": "48 listings, 11 relevant",
-   "weworkremotely": "233 listings, 23 relevant",
-   "jobicy": "100 listings, 12 relevant",
+   "remoteok": "52 listings, 11 relevant",
+   "weworkremotely": "263 listings, 30 relevant",
+   "jobicy": "100 listings, 8 relevant",
    "himalayas": "400 listings, 200 relevant",
-   "workingnomads": "37 listings, 0 relevant"
+   "workingnomads": "36 listings, 0 relevant"
   },
   "arbeitsagentur": {
    "after_title_filter": 0
   },
   "boards": {
-   "raw": 1574,
-   "after_title_filter": 195
+   "raw": 900,
+   "after_title_filter": 112
   },
-  "linkedin_descriptions_fetched": 9
+  "linkedin_descriptions_fetched": 1
  },
  "errors": [],
- "new_candidates": 30,
- "collected_after_filters": 601
+ "new_candidates": 17,
+ "collected_after_filters": 522
 }
