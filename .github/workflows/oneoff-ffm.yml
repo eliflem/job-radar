@@ -1,0 +1,23 @@
+name: One-off Frankfurt part-time scan
+on:
+  push:
+    branches: [oneoff/frankfurt-parttime]
+    paths: ["oneoff/ffm_parttime.py", ".github/workflows/oneoff-ffm.yml"]
+permissions:
+  contents: write
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11", cache: pip }
+      - run: pip install -r requirements.txt
+      - run: python oneoff/ffm_parttime.py
+      - run: |
+          git config user.name "job-radar-bot"
+          git config user.email "job-radar-bot@users.noreply.github.com"
+          git add oneoff/results.json
+          git commit -m "one-off Frankfurt part-time results"
+          git push
